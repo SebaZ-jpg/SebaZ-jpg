@@ -75,21 +75,6 @@ Proyecto académico orientado a la gestión de un negocio de relojería de lujo 
 
 </div>
 
-## 🐍 Contribuciones
-
-<div align="center">
-
-  
-</div>
-
----
-
-## 📈 Mi actividad en GitHub
-
----
-
-## 📈 Actividad en GitHub
-
 <p align="center">
   <a href="https://github.com/SebaZ-jpg">
     <img src="https://img.shields.io/badge/GitHub-SebaZ--jpg-181717?style=for-the-badge&logo=github" />
