@@ -40,7 +40,9 @@ Tecnologías con las que he trabajado y que estoy aprendiendo:
 
 </div>
 
-<p align="center" style="margin-top: 15px;">
+<br>
+
+<p align="center">
   <strong>Containerización:</strong> Docker · Docker Compose
 </p>
 
