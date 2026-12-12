@@ -33,7 +33,7 @@ Tecnologías con las que he trabajado y que estoy aprendiendo:
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,django,postgres,mysql,mongodb,docker,git,github,vscode&perline=7" alt="Tecnologías y herramientas" />
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,html,css,django,postgres,mongodb,docker,git,github,vscode&perline=7" alt="Tecnologías y herramientas" />
 
 </div>
 
