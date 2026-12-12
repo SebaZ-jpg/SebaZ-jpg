@@ -40,6 +40,10 @@ Tecnologías con las que he trabajado y que estoy aprendiendo:
 
 </div>
 
+<p align="center">
+  <strong>Containerización:</strong> Docker · Docker Compose
+</p>
+
 ## 🚀 Proyectos destacados
 
 ### ⌚ [Cronoss / LÆSE](https://github.com/SebaZ-jpg/Proyecto_Intermodular_DAM1)
