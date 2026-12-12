@@ -85,6 +85,12 @@ Proyecto académico orientado a la gestión de un negocio de relojería de lujo 
 
 ---
 
+## 📈 Mi actividad en GitHub
+
+![Snake animation](https://raw.githubusercontent.com/SebaZ-jpg/SebaZ-jpg/output/dist/github-contribution-grid-snake.svg)
+
+---
+
 <div align="center">
 
   **Gracias por visitar mi perfil.**
