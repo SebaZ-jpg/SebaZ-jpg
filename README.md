@@ -10,7 +10,7 @@
 
   [![GitHub](https://img.shields.io/badge/GitHub-SebaZ--jpg-181717?style=flat-square&logo=github)](https://github.com/SebaZ-jpg)
   &nbsp;&nbsp;
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sebastián%20Alonso-0A66C2?style=flat-square&logo=linkedin)](www.linkedin.com/in/sebassaceroguiop)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sebastián%20Alonso-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/sebassaceroguiop)
   
 
 </div>
